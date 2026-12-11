@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- 나갈토끼 | 제작: 최어진 | 무단 수정·재배포 금지 | (c) 2026 최어진. All rights reserved. -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -25,6 +26,7 @@ html,body{margin:0;background:var(--bg);color:var(--ink);
   font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
   font-size:var(--fs);line-height:1.45;word-break:keep-all}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+button,input,select,textarea,label{word-break:keep-all}
 .app{max-width:440px;margin:0 auto;min-height:100vh;padding:calc(14px + env(safe-area-inset-top)) 16px 110px}
 .hidden{display:none!important}
 
@@ -33,6 +35,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .top .face{width:52px;height:52px;flex:none}
 .top h1{font-size:1.15em;margin:0}
 .top p{margin:0;color:var(--sub);font-size:.82em}
+.top .made{font-size:.66em;margin-top:2px;opacity:.85}
+.top .made span{white-space:nowrap}
 .top .grow{flex:1}
 .carrot{display:flex;align-items:center;gap:4px;background:var(--card);border:2px solid var(--line);
   border-radius:99px;padding:6px 12px;font-weight:700}
@@ -175,6 +179,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
     <div class="grow">
       <h1>나갈토끼</h1>
       <p id="hello">오늘도 같이 준비해요</p>
+      <p class="made"><span>제작 최어진 ·</span> <span>무단 수정·재배포 금지</span></p>
     </div>
     <div class="carrot" aria-label="당근 개수"><span>🥕</span><span id="carrotNum">0</span></div>
     <button class="iconbtn" id="openSet" aria-label="설정">⚙️</button>
